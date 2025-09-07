@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894911328157",
+    "project_id": "travelapp-2025",
+    "storage_bucket": "travelapp-2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894911328157:android:943d9fb840eedb5128c974",
+        "android_client_info": {
+          "package_name": "com.example.trevel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk4tlTbS9mBwn7ilU307_pXqYPr43IfeE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
